@@ -4,6 +4,7 @@ Bilingual reference for the white analog electronics lab PCBs. The guide contain
 
 - [English guide](index.html)
 - [简体中文指导书](zh-cn.html)
+- [Assembled hardware photos / 装配照片参考](hardware/)
 
 For offline reading, download this repository as a ZIP and open `index.html` after extracting it. Both editions use the shared `media/` folder.
 
